@@ -1,0 +1,1 @@
+The software to run on the on board computer (rp2350 / pico 2w) for a model rocket with the primary mission of logging the attitude and flight over the whole flight.
